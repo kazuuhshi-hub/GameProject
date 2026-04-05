@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    height: 100%;
+    background: rgb(229, 255, 219);
+}
+.welcome{
+    margin-top: -30px;
+}
+.mainn{
+    text-align: center;
+    padding: 40px;
+}
+.box{
+    margin-top: 35px;
+    border: 2px solid black;
+    height: 75vh;
+    background-color: rgb(112, 225, 112);
+    overflow: hidden;
+}
+.footer-farm{
+    margin-top: 20px;
+    padding: 20px;
+}
+.footer-farm button{
+    margin: 0 30px;
+    border: none;
+    background-color: transparent;
+}
+.fruits-img{
+    position: relative;
+    margin-top: 20px;
+}
+.bg img{
+    border-radius: 10px;
+}
+#FarmImg{
+    position: absolute;
+    top: 70%;
+    left: 73%;
+    transition: 0.3s;
+}
+#BackHome{
+    background-color: green;
+    padding: 0 10px;
+    border: none;
+    margin-top: 20px;
+}

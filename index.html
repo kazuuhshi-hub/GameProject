@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <title>Grow a Ace</title>
+</head>
+<body>
+    <div class="navbar">
+        <h2 id="GameName">Grow a Ace</h2>
+    </div>
+    <div class="mainn">
+        <div class="box">
+            <div class="pet-box">
+                <h2 id="NamePet">BOSS ES</h2>
+                <!-- Image Pet -->
+                <div class="img-pet">
+                    <div class="bg">
+                         <div class="container-fruits">
+                            <button id="Fruits">Fruits</button>
+                        </div>
+                        <img src="bg.jpg" alt="" width="600" height="400">
+                        <img id="AcePet" src="babyAce.png" alt="" width="250">
+                    </div>
+                </div>
+                <p class="hunger">Hunger: <span id="Hunger">100</span></p>
+                <div class="pet-attributes">
+                    <p class="level">Level: <span id="Level">1</span></p>
+                    <div class="feeder">
+                        <button onclick ="feedpet()">Feed 🍎</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu">
+            <button id="Farm"><img src="farmer.png" alt="" width="50"></button>
+            <button id="Inventory"><img src="fertilizer.png" alt="" width="50"></button>
+        </div>
+    </div>
+
+    <audio id="feedsound" src="Num Num Num Roblox sound effect.mp3"></audio>
+    <audio id="Music" src=""></audio>
+    <script src="index.js"></script>
+    <script src="function-button.js"></script>
+</body>
+</html>

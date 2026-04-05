@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="farm.css">
+    <link rel="stylesheet" href="responsive.css">
+    <title>Grow a Ace - Farm</title>
+</head>
+<body>
+    <div class="mainn">
+        <h2 class="welcome">Farm</h2>
+        <div class="box">
+            <h2>Your Farm</h2>
+            <p id="farmstatus"></p>
+            <div class="fruits-img">
+                 <div class="bg">
+                    <img src="farming.jpg" alt="" width="350">
+                </div>
+                <img id="FarmImg" src=""" alt="" width="60">
+            </div>
+            <div class="footer-farm">
+                <button onclick="plant()"><img src="plant.png" alt="" width="60"></button>
+                <button onclick="harvest()"><img src="harvest.png" alt="" width="60"></button>
+            </div>
+        </div>
+        <button id="BackHome"><img src="home.png" alt="" width="50"></button>
+    </div>
+
+    <audio id="plantsound">
+        <source src="plant.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="Music" src="Vivaldi - Spring.mp3"></audio>
+    <script src="index.js"></script>
+    <script src="function-button.js"></script>
+    <script src="farm.js"></script>
+</body>
+</html>

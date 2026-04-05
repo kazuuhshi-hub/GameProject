@@ -1,0 +1,15 @@
+
+@media (max-width: 400px){
+    #AcePet{
+        margin-left: 15px;
+        width: 220px;
+        top: 23%;
+    }
+    .bg img{
+        margin-left: -5px;
+        width: 370px;
+    }
+    .mainn{
+        padding: 40px 10px;
+    }
+}
